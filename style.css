@@ -1,0 +1,48 @@
+html { font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(170, 194, 239);
+
+}
+header{ border-radius: 5%;
+background-color: aquamarine;
+color: pink;
+margin: 10%;
+border: solid black;
+border: 10px;
+padding: 15px;
+border-radius: 0.5rem;}
+p{
+    display:inline-block;
+    background-color: antiquewhite;
+    border-color: black;
+    border: 5px;
+    padding: 10px;
+    margin: 10px;
+    text-align: justify;
+    border: radius 5px; 
+    border-radius: 0.4rem;
+
+}
+p:hover{
+    animation:0.5s;
+    background-color: blue;
+    color: pink;
+    border: radius 5px; 
+    border-radius: 0.4rem;
+
+    
+}
+h1{ background-color: bisque;
+    border: radius 5px; 
+    border-radius: 0.4rem;}
+    .barra-lateral{
+        position:f 
+        padding: top 20px;
+    }
+    .barra-lateral ul{
+        list-style: none;
+        padding: 0%;
+        margin: 0%;
+    }
